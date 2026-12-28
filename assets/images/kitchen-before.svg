@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Kitchen before cleaning">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf4fb"/><stop offset="1" stop-color="#b9d5e8"/></linearGradient></defs>
+<rect width="900" height="560" fill="url(#bg)"/><rect x="70" y="65" width="760" height="430" rx="28" fill="#f1f3f5"/><rect x="120" y="115" width="660" height="300" rx="12" fill="#c5cbd0"/><path d="M120 255h660M340 115v300M560 115v300" stroke="#eef1f3" stroke-width="8"/><path d="M160 170l75 20-25 40-70-20zm300 130l90-15 10 40-95 20zM640 190l70 20-15 35-70-25z" fill="#9aa4ac" opacity=".7"/><circle cx="265" cy="350" r="28" fill="#aab2b8"/><path d="M265 322v56M237 350h56" stroke="#eef1f3" stroke-width="6"/>
+<g fill="#173d63" opacity=".08"><circle cx="110" cy="90" r="38"/><circle cx="790" cy="470" r="55"/></g>
+</svg>

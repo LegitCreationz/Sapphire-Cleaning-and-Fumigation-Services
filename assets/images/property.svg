@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Property preparation">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf4fb"/><stop offset="1" stop-color="#b9d5e8"/></linearGradient></defs>
+<rect width="900" height="560" fill="url(#bg)"/><rect x="70" y="65" width="760" height="430" rx="28" fill="#f8fbff"/><path d="M170 250l280-175 280 175v195H170z" fill="#dcebf5"/><path d="M130 255L450 55l320 200" fill="none" stroke="#173d63" stroke-width="24" stroke-linejoin="round"/><rect x="390" y="315" width="120" height="130" rx="8" fill="#8db7d4"/><rect x="230" y="275" width="90" height="85" rx="8" fill="#fff"/><rect x="580" y="275" width="90" height="85" rx="8" fill="#fff"/><path d="M275 275v85M230 317h90M625 275v85M580 317h90" stroke="#8db7d4" stroke-width="7"/><path d="M210 445h480" stroke="#173d63" stroke-width="10"/><circle cx="715" cy="145" r="33" fill="#d9eee7"/><path d="M715 120v50M690 145h50" stroke="#31947c" stroke-width="7"/>
+<g fill="#173d63" opacity=".08"><circle cx="110" cy="90" r="38"/><circle cx="790" cy="470" r="55"/></g>
+</svg>

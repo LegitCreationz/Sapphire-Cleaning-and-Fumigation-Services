@@ -1,0 +1,7 @@
+<?php
+require_once "../config/database.php"; require_once "../includes/functions.php"; require_customer();
+$stmt=$pdo->prepare("SELECT * FROM bookings WHERE customer_id=? ORDER BY created_at DESC"); $stmt->execute([$_SESSION["customer_id"]]); $bookings=$stmt->fetchAll();
+$pageTitle="My Bookings | Sapphire"; include "../includes/header.php";
+?>
+<section class="section section-soft"><div class="container"><div class="dashboard"><aside class="dash-nav"><strong>MY ACCOUNT</strong><a href="dashboard.php">My bookings</a><a href="../book-service.php">Book a service</a><a href="../logout.php">Log out</a></aside><div class="dash-content"><span class="eyebrow">Customer area</span><h2>Welcome, <?=e($_SESSION["customer_name"]??"Customer")?></h2><p>View your service requests and their current status.</p><a class="button" href="../book-service.php">Request a service</a><div class="table-wrap spacer-top"><table><thead><tr><th>Service</th><th>Date</th><th>Time</th><th>Status</th></tr></thead><tbody><?php foreach($bookings as $b):?><tr><td><?=e($b["service"])?></td><td><?=e($b["preferred_date"])?></td><td><?=e(substr($b["preferred_time"],0,5))?></td><td><span class="status"><?=e(ucfirst($b["status"]))?></span></td></tr><?php endforeach;?></tbody></table><?php if(!$bookings):?><div class="empty-state">You have not made a booking yet.</div><?php endif;?></div></div></div></div></section>
+<?php include "../includes/footer.php"; ?>

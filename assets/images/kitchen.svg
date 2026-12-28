@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Kitchen deep cleaning">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf4fb"/><stop offset="1" stop-color="#b9d5e8"/></linearGradient></defs>
+<rect width="900" height="560" fill="url(#bg)"/><rect x="70" y="65" width="760" height="430" rx="28" fill="#f9fbfd"/><rect x="110" y="105" width="680" height="170" rx="12" fill="#dcebf5"/><path d="M130 245h640" stroke="#fff" stroke-width="12"/><rect x="120" y="300" width="660" height="145" rx="12" fill="#9dbbd0"/><path d="M120 370h660M340 300v145M560 300v145" stroke="#f8fbff" stroke-width="8"/><rect x="385" y="290" width="130" height="25" rx="8" fill="#173d63"/><path d="M410 290v-35h80v35" fill="#b8d2e4" stroke="#173d63" stroke-width="7"/><circle cx="185" cy="170" r="27" fill="#fff"/><path d="M185 142v56M157 170h56" stroke="#8bb8d4" stroke-width="7"/><path d="M665 145q40-45 80 0" fill="none" stroke="#fff" stroke-width="10"/>
+<g fill="#173d63" opacity=".08"><circle cx="110" cy="90" r="38"/><circle cx="790" cy="470" r="55"/></g>
+</svg>

@@ -1,0 +1,18 @@
+
+# Database credentials
+/config/database.php
+
+# SQL database files
+/database/
+
+# Environment secrets
+.env
+.env.*
+
+# User uploads and logs
+/uploads/
+/logs/
+
+# System files
+.DS_Store
+Thumbs.db

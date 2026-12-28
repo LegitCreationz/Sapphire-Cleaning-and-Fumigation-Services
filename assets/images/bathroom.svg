@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Bathroom refresh">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf4fb"/><stop offset="1" stop-color="#b9d5e8"/></linearGradient></defs>
+<rect width="900" height="560" fill="url(#bg)"/><rect x="70" y="65" width="760" height="430" rx="28" fill="#f8fbff"/><rect x="120" y="105" width="660" height="330" rx="12" fill="#dcebf5"/><path d="M120 215h660M340 105v330M560 105v330" stroke="#fff" stroke-width="8"/><rect x="185" y="270" width="180" height="105" rx="12" fill="#fff"/><path d="M220 270v-35h110v35" fill="none" stroke="#8db7d4" stroke-width="10"/><ellipse cx="275" cy="325" rx="52" ry="25" fill="#b7d3e6"/><rect x="500" y="250" width="190" height="150" rx="14" fill="#fff"/><path d="M520 250v-50h150v50" fill="none" stroke="#8db7d4" stroke-width="10"/><path d="M580 180q-20-30 0-55q20 25 0 55" fill="#73b6d2"/>
+<g fill="#173d63" opacity=".08"><circle cx="110" cy="90" r="38"/><circle cx="790" cy="470" r="55"/></g>
+</svg>
